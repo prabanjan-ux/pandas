@@ -1,7 +1,4 @@
-import pandas as pd
+import numpy as np
 
-sales = pd.DataFrame({"amount": [100, 200]})
-new_sales = pd.DataFrame({"amount": [300]})
-
-combined = sales.append(new_sales, ignore_index=True)
-print(combined)
+values = np.array([1.5, 2.5, 3.5], dtype=np.float_)
+print(values)
